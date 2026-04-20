@@ -1,0 +1,39 @@
+Kebijakan Privasi - Integrasi Google Home dengan Home Assistant
+
+Tanggal berlaku: 20 April 2026
+
+Dokumen ini menjelaskan bagaimana data digunakan pada integrasi Google Home dengan Home Assistant pribadi.
+
+1. Ruang Lingkup
+Integrasi ini digunakan untuk menghubungkan akun Google Home dengan instance Home Assistant pribadi agar pengguna dapat mengontrol perangkat smart home melalui perintah suara atau aplikasi Google Home.
+
+2. Data yang Diproses
+Integrasi ini dapat memproses data berikut:
+- Identitas akun yang diperlukan untuk proses autentikasi.
+- Informasi status perangkat smart home (misalnya ON/OFF, suhu, kelembapan, status kunci).
+- Perintah kontrol perangkat dari pengguna.
+
+3. Tujuan Penggunaan Data
+Data digunakan hanya untuk:
+- Autentikasi dan otorisasi akun.
+- Sinkronisasi perangkat dengan Google Home.
+- Menjalankan perintah kontrol perangkat dan pelaporan status.
+
+4. Penyimpanan dan Keamanan
+- Kredensial dan konfigurasi disimpan pada server pribadi Home Assistant.
+- Akses ke sistem dilindungi menggunakan autentikasi akun Home Assistant dan koneksi HTTPS.
+- Data tidak dipublikasikan untuk penggunaan umum.
+
+5. Pembagian Data
+Data tidak dijual dan tidak dibagikan ke pihak ketiga untuk tujuan komersial. Pemrosesan data pihak ketiga hanya terjadi sejauh diperlukan oleh layanan Google Home/Google Assistant untuk fungsi integrasi.
+
+6. Hak Pengguna
+Pengguna dapat:
+- Memutuskan koneksi layanan kapan saja dari aplikasi Google Home.
+- Menghapus atau mengubah konfigurasi integrasi di Home Assistant.
+
+7. Perubahan Kebijakan
+Kebijakan ini dapat diperbarui sewaktu-waktu untuk menyesuaikan perubahan teknis atau kebijakan layanan terkait.
+
+8. Kontak
+Untuk pertanyaan terkait kebijakan privasi ini, hubungi pengelola sistem Home Assistant Anda.
